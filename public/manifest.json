@@ -1,0 +1,19 @@
+{
+  "name": "Undercover 100",
+  "short_name": "Undercover",
+  "description": "Gioco sociale pass-and-play in italiano con 100 coppie di parole su singolo dispositivo.",
+  "lang": "it",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12161c",
+  "theme_color": "#12161c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
