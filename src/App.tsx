@@ -536,6 +536,7 @@ export default function App() {
         {phase === "elimination_reveal" && activeRound && eliminatedPlayer && (
           <EliminationRevealView
             eliminatedPlayer={eliminatedPlayer}
+            civilianWord={activeRound.civilianWord}
             mrWhiteGuessPending={activeRound.mrWhiteGuessPending}
             onMrWhiteGuessResult={handleMrWhiteGuessResult}
             onContinue={handleContinueAfterReveal}
