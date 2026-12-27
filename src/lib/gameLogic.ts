@@ -9,8 +9,8 @@ import {
 
 export const DEFAULT_CONFIG: GameConfig = {
   undercoverCount: 1,
-  mrWhiteEnabled: true,
-  mrWhiteCount: 1,
+  mrWhiteEnabled: false,
+  mrWhiteCount: 0,
   selectedCategories: [...ALL_CATEGORIES],
   randomizePairDirection: true,
   revealRoleLabelOnCard: false,
@@ -47,7 +47,7 @@ export function getRecommendedRoles(playerCount: number, mrWhiteEnabled: boolean
   if (playerCount <= 4) {
     return {
       undercoverCount: 1,
-      mrWhiteCount: mrWhiteEnabled && playerCount >= 4 ? 1 : 0,
+      mrWhiteCount: 0,
     };
   }
   if (playerCount <= 6) {
@@ -202,7 +202,7 @@ export function checkWinCondition(
     return "civilians";
   }
 
-  if (aliveUndercovers + aliveMrWhites >= aliveCivilians && aliveUndercovers + aliveMrWhites > 0) {
+  if (aliveCivilians <= 1 && aliveUndercovers + aliveMrWhites > 0) {
     return "infiltrators";
   }
 
